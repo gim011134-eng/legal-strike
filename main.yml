@@ -2,7 +2,7 @@ import requests
 import time
 import random
 
-target = "7i7.m"
+target = "6q8v9"
 url = f"https://www.instagram.com/{target}/"
 
 # هويات متنوعة لمحاكاة مئات الأشخاص
